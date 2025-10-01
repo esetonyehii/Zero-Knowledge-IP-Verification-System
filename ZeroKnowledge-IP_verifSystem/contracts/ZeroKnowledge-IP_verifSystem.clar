@@ -327,7 +327,6 @@
         (ok true)
     )
 )
-
 ;; Challenge an IP registration
 (define-public (challenge-ip
     (ip-id uint)
