@@ -298,7 +298,6 @@
         (ok true)
     )
 )
-
 ;; Grant access to another party for verification
 (define-public (grant-access
     (ip-id uint)
