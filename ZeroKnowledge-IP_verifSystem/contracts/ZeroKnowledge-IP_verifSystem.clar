@@ -417,7 +417,6 @@
         (ok true)
     )
 )
-
 ;; Revoke access
 (define-public (revoke-access (ip-id uint) (grantee principal))
     (let
