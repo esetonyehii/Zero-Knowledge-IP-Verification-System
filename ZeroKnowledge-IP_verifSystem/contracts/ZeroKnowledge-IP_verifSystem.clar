@@ -367,7 +367,6 @@
         (ok true)
     )
 )
-
 ;; Resolve a challenge (by contract owner or arbitrator)
 (define-public (resolve-challenge
     (ip-id uint)
