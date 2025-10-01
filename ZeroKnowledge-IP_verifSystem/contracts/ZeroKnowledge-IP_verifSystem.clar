@@ -77,7 +77,6 @@
         challenger-won: bool
     }
 )
-
 ;; Access Control - who can view/verify specific IP
 (define-map access-grants
     {ip-id: uint, grantee: principal}
