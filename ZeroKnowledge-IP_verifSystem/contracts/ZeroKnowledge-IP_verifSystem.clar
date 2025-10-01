@@ -272,7 +272,6 @@
         (ok verification-id)
     )
 )
-
 ;; Verify IP ownership (by owner or authorized party)
 (define-public (verify-ip (ip-id uint))
     (let
