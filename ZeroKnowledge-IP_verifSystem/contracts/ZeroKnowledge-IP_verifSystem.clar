@@ -206,7 +206,6 @@
         (ok ip-id)
     )
 )
-
 ;; Register as a verifier
 (define-public (register-verifier)
     (let ((current-supply stx-liquid-supply))
