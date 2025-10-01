@@ -222,7 +222,6 @@
         (ok true)
     )
 )
-
 ;; Submit zero-knowledge proof for verification
 (define-public (submit-zk-proof
     (ip-id uint)
