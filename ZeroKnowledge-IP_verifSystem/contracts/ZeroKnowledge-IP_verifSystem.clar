@@ -173,7 +173,6 @@
 )
 
 ;; Public functions
-
 ;; Register new IP with commitment hash
 (define-public (register-ip 
     (commitment-hash (buff 32))
