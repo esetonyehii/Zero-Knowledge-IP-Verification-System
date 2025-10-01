@@ -65,7 +65,6 @@
         registration-time: uint
     }
 )
-
 ;; Challenge Registry - for disputed IPs
 (define-map challenges
     uint ;; ip-id
