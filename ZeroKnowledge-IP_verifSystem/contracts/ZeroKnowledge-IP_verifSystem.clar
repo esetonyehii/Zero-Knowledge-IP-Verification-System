@@ -429,7 +429,6 @@
         (ok (map-delete access-grants {ip-id: ip-id, grantee: grantee}))
     )
 )
-
 ;; Deactivate verifier (self or owner)
 (define-public (deactivate-verifier (verifier principal))
     (let
