@@ -54,7 +54,6 @@
         is-valid: bool
     }
 )
-
 ;; Verifier Registry - trusted verifiers who can validate proofs
 (define-map verifiers
     principal
