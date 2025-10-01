@@ -42,7 +42,6 @@
         verifier-count: uint
     }
 )
-
 ;; Zero-Knowledge Proofs - stores proof data without revealing IP
 (define-map zk-proofs
     uint ;; verification-id
